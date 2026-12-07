@@ -423,6 +423,9 @@ button {
 }
 
 .project-card {
+    display:flex;
+    flex-direction:column;
+    min-width:0;
     overflow:hidden;
     transition:.25s
 }
@@ -432,15 +435,68 @@ button {
     box-shadow:var(--shadow)
 }
 
-.project-card>img {
+.project-card>img,.project-placeholder {
     width:100%;
-    aspect-ratio:16/11;
+    aspect-ratio:1;
     object-fit:cover;
     background:var(--surface-2)
 }
 
+.project-placeholder {
+    display:grid;
+    place-items:center;
+    color:var(--muted);
+    font-size:clamp(2rem, 7vw, 4rem);
+    font-weight:800;
+}
+
 .project-content {
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    gap:10px;
+    align-items:flex-start;
     padding:24px
+}
+
+.project-featured {
+    grid-column:1 / -1;
+    display:grid;
+    grid-template-columns:minmax(0, 2fr) minmax(0, 3fr);
+    align-items:start;
+}
+
+.project-featured .project-title {
+    grid-column:1 / -1;
+    font-size:clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.project-demo {
+    width:100%;
+}
+
+.project-demo summary {
+    cursor:pointer;
+    font-weight:700;
+}
+
+.project-demo img {
+    width:100%;
+    aspect-ratio:1;
+    margin-top:8px;
+}
+
+.project-link {
+    text-decoration:underline;
+    font-weight:700;
+}
+
+.project-content .project-caption {
+    font-size:.8rem;
+}
+
+.additional-title {
+    margin:36px 0 16px;
 }
 
 .project-type {
@@ -450,10 +506,10 @@ button {
     letter-spacing:.1em
 }
 
-.project-content h3 {
+.project-title {
     font-size:1.25rem;
     line-height:1.25;
-    margin:.35rem 0 .7rem
+    padding:18px 24px
 }
 
 .project-content>p:not(.project-type) {
@@ -465,7 +521,8 @@ button {
     display:flex;
     flex-wrap:wrap;
     gap:7px;
-    margin-top:18px
+    margin-top:auto;
+    padding-top:8px
 }
 
 .project-tags span {

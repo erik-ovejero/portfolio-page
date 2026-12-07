@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio de Erik Maximiliano Ovejero, estudiante de Licenciatura en Informática orientado al desarrollo backend con Java, Spring Boot y MySQL.">
+        content="Portfolio de Erik Maximiliano Ovejero, Java Backend Developer. Proyectos con Java, Spring Boot, APIs REST y SQL.">
     <meta name="author" content="Erik Maximiliano Ovejero">
     <meta name="theme-color" content="#0f172a">
     <meta property="og:title" content="Erik Ovejero | Java Backend Developer">
@@ -52,14 +52,11 @@
             <div class="hero-copy reveal">
                 <p class="eyebrow" data-i18n="heroEyebrow">Hola, soy</p>
                 <h1>Erik Maximiliano Ovejero</h1>
-                <p class="hero-role" data-i18n="heroRole">Desarrollador Backend Java en formación</p>
-                <p class="hero-description" data-i18n="heroDescription">Estudiante avanzado de Licenciatura en
-                    Informática, enfocado en Java, Spring Boot, APIs REST y bases de datos MySQL. Construyo aplicaciones
-                    orientadas a resolver problemas reales y sigo fortaleciendo mis conocimientos de arquitectura
-                    backend.</p>
+                <p class="hero-role" data-i18n="heroRole">Java Backend Developer</p>
+                <p class="hero-description" data-i18n="heroDescription">Soy Erik Ovejero, Analista Universitario en Sistemas de Computación y desarrollador orientado a backend con Java y Spring Boot. Desarrollé un sitio inmobiliario para un cliente de Bariloche y trabajé en proyectos de gestión, APIs REST y autenticación. Busco oportunidades junior de desarrollo backend.</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="#projects" data-i18n="viewProjects">Ver proyectos</a>
-                    <a class="button button-secondary" href="assets/CV-Erik-Maximiliano-Ovejero.pdf" target="_blank"
+                    <a class="button button-secondary" href="assets/CurriculimV%20-%20Erik%20Maximiliano%20Ovejero.pdf" target="_blank"
                         rel="noopener" data-i18n="downloadCv">Ver CV</a>
                 </div>
                 <div class="social-links" aria-label="Redes profesionales">
@@ -94,24 +91,18 @@
                 <div class="about-image reveal"><img src="assets/about-pic.png"
                         alt="Erik Ovejero trabajando en sus proyectos"></div>
                 <div class="about-content reveal">
-                    <p data-i18n="aboutText1">Mi objetivo profesional es desarrollarme como Java Backend Developer.
-                        Durante la carrera trabajé en aplicaciones de escritorio, sistemas conectados a MySQL, diseño
-                        orientado a objetos, pruebas y proyectos académicos de arquitectura de software.
-                    </p>
-                    <p data-i18n="aboutText2">Actualmente continúo profundizando Spring Boot, desarrollo de APIs REST,
-                        seguridad y buenas prácticas. Me interesa escribir código claro,
-                        comprender cómo funciona cada componente y convertir requisitos concretos en soluciones
-                        mantenibles.</p>
+                    <p data-i18n="aboutText1">Vivo en San Carlos de Bariloche, Río Negro, Argentina.</p>
+                    <p data-i18n="aboutText2">Español nativo e inglés fluido.</p>
                     <div class="about-cards">
                         <article class="info-card">
                             <span class="card-icon">🎓</span>
                             <h3 data-i18n="educationTitle">Formación</h3>
-                            <p data-i18n="educationText">Licenciatura en Informática<br>Etapa avanzada de la carrera</p>
+                            <p data-i18n="educationText">Analista Universitario en Sistemas de Computación por Universidad Siglo 21. Licenciatura en Informática en curso.</p>
                         </article>
                         <article class="info-card">
                             <span class="card-icon">💻</span>
                             <h3 data-i18n="focusTitle">Especialización</h3>
-                            <p data-i18n="focusText">Java Backend<br>Spring Boot y MySQL</p>
+                            <p data-i18n="focusText">Java, Spring Boot y APIs REST.</p>
                         </article>
                     </div>
                 </div>
@@ -126,13 +117,11 @@
             <div class="skills-grid">
                 <article class="skill-group reveal">
                     <h3 data-i18n="backendTitle">Backend y Java</h3>
-                    <div class="skill-list"><span>Java</span><span>Spring Boot</span><span>REST
-                            APIs</span><span>JDBC</span><span>Maven</span></div>
+                    <div class="skill-list"><span>Java</span><span>Spring Boot</span><span>Spring Web</span><span>Spring Security</span><span data-i18n="restApis">APIs REST</span><span>JDBC</span><span>Maven</span></div>
                 </article>
                 <article class="skill-group reveal">
                     <h3 data-i18n="databaseTitle">Bases de datos</h3>
-                    <div class="skill-list"><span>MySQL</span><span>SQL</span><span>Modelado
-                            relacional</span>
+                    <div class="skill-list"><span>SQL</span><span>MySQL</span><span>PostgreSQL</span>
                     </div>
                 </article>
                 <article class="skill-group reveal">
@@ -161,40 +150,71 @@
                 <h2 data-i18n="projectsTitle">Proyectos</h2>
             </div>
             <div class="projects-grid">
-                <article class="project-card reveal">
-                    <img src="assets/project-1.png" alt="Sistema de gestión hotelera desarrollado en Java">
+                <article class="project-card reveal project-featured">
+                    <h3 class="project-title" data-i18n="rossiTitle">Rossi Quiroga Propiedades</h3>
+                    <img loading="lazy" src="assets/rossi-catalogo.webp" alt="Catálogo de Rossi Quiroga Propiedades con datos de demostración">
                     <div class="project-content">
-                        <p class="project-type">Java Desktop</p>
-                        <h3 data-i18n="hotelTitle">Sistema de gestión hotelera</h3>
-                        <p data-i18n="hotelText">Aplicación Java Swing con MySQL para gestionar usuarios, huéspedes,
-                            habitaciones, reservas, pagos, facturación, disponibilidad y reportes. Implementa
-                            arquitectura MVC, DAO, validaciones y principios de POO.</p>
-                        <div class="project-tags">
-                            <span>Java</span><span>Swing</span><span>MySQL</span><span>JDBC</span><span>MVC</span></div>
+                        <p class="project-type" data-i18n="rossiType">Proyecto para cliente real</p>
+                        <p data-i18n="rossiText1">Diseñé, desarrollé y mantengo un sitio inmobiliario en Bariloche con catálogo público, filtros, propiedades destacadas y páginas de detalle con galería.</p>
+                        <p data-i18n="rossiText2">El panel protegido con Spring Security permite crear, editar y eliminar publicaciones, subir y reordenar imágenes y gestionar precios en USD o ARS.</p>
+                        <p class="project-caption" data-i18n="rossiCaption">Capturas locales con datos de demostración.</p>
+                        <details class="project-demo">
+                            <summary data-i18n="rossiPanel">Ver captura del panel administrativo</summary>
+                            <img loading="lazy" src="assets/rossi-panel.webp" alt="Panel administrativo de Rossi Quiroga Propiedades con datos de demostración">
+                        </details>
+                        <a class="project-link" href="https://cazvid.com/es/cazume/erik-maximiliano-ovejero-36a3bd" target="_blank" rel="noopener noreferrer" data-i18n="rossiLink">Ver experiencia en el perfil profesional</a>
+                        <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>Spring Web</span><span>Spring Security</span><span>Thymeleaf</span><span>Bootstrap</span><span>MySQL</span></div>
                     </div>
                 </article>
                 <article class="project-card reveal">
-                    <img src="assets/project-2.png" alt="Aplicación Android de reconocimiento de texto">
+                    <h3 class="project-title" data-i18n="hotelTitle">Sistema de gestión hotelera</h3>
+                    <img loading="lazy" src="assets/project-1.png" alt="Sistema de gestión hotelera desarrollado en Java">
                     <div class="project-content">
-                        <p class="project-type">Android</p>
-                        <h3 data-i18n="ocrTitle">Aplicación OCR para Android</h3>
-                        <p data-i18n="ocrText">Aplicación móvil que captura imágenes, reconoce texto y permite
-                            reutilizar el contenido obtenido. Desarrollada con CameraX, ML Kit y una interfaz moderna
-                            para Android.</p>
-                        <div class="project-tags"><span>Android</span><span>Java /
-                                Kotlin</span><span>CameraX</span><span>ML Kit</span></div>
+                        <p class="project-type" data-i18n="hotelType">Proyecto universitario completo</p>
+                        <p data-i18n="hotelText1">La recepción valida la disponibilidad y la capacidad al reservar, registra el check-in y los pagos y emite la factura PDF al hacer el check-out.</p>
+                        <p data-i18n="hotelText2">El sistema gestiona huéspedes, habitaciones y reportes, distingue permisos de administrador y recepcionista e impide facturas duplicadas y pagos que superen el total.</p>
+                        <a class="project-link" href="https://github.com/erik-ovejero/sistema-gestion-hotel" target="_blank" rel="noopener noreferrer" data-i18n="hotelLink">Ver repositorio</a>
+                        <div class="project-tags"><span>Java</span><span>Swing</span><span>JDBC</span><span>MySQL</span><span>OpenPDF</span></div>
                     </div>
                 </article>
                 <article class="project-card reveal">
-                    <img src="assets/project-3.png" alt="Generador de exámenes de opción múltiple">
+                    <h3 class="project-title" data-i18n="jwtTitle">API REST con JWT</h3>
+                    <div class="project-placeholder" aria-hidden="true">JWT</div>
                     <div class="project-content">
-                        <p class="project-type">Java Desktop</p>
-                        <h3 data-i18n="quizTitle">Generador de exámenes</h3>
-                        <p data-i18n="quizText">Programa con interfaz gráfica que carga preguntas desde archivos de
-                            texto, genera evaluaciones de verdadero o falso y opción múltiple, corrige respuestas y
-                            muestra la solución correcta.</p>
-                        <div class="project-tags"><span>Java</span><span>Swing</span><span>Archivos
-                                TXT</span><span>POO</span></div>
+                        <p class="project-type" data-i18n="jwtType">Autenticación</p>
+                        <p data-i18n="jwtText1">Proyecto de backend en Java con autenticación mediante tokens JWT para controlar el acceso a recursos de una API REST.</p>
+                        <div class="project-tags"><span>Java</span><span>JWT</span></div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <h3 class="project-title" data-i18n="chatTitle">Chatbot web con Gemini</h3>
+                    <img loading="lazy" src="assets/gemini-chat.webp" alt="Interfaz local del prototipo de chat">
+                    <div class="project-content">
+                        <p class="project-type" data-i18n="chatType">Prototipo en desarrollo</p>
+                        <p data-i18n="chatText1">La interfaz está implementada y se conecta a un backend preparado para consultar la API de Gemini. La respuesta del proveedor sigue pendiente de estabilización.</p>
+                        <p data-i18n="chatText2">La integración se configura mediante variables de entorno y contempla tiempos de espera, reintentos y caídas del proveedor.</p>
+                        <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>Thymeleaf</span><span>JavaScript</span><span>Gemini API</span></div>
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <h3 class="project-title" data-i18n="quizTitle">Generador de exámenes</h3>
+                    <img loading="lazy" src="assets/project-3.png" alt="Generador de exámenes de opción múltiple">
+                    <div class="project-content">
+                        <p class="project-type" data-i18n="quizType">Aplicación de escritorio</p>
+                        <p data-i18n="quizText1">Carga preguntas desde archivos de texto, genera evaluaciones de verdadero o falso y opción múltiple, corrige respuestas y muestra la solución correcta.</p>
+                        <div class="project-tags"><span>Java</span><span>Swing</span><span>TXT</span><span>POO</span></div>
+                    </div>
+                </article>
+            </div>
+            <h3 class="additional-title" data-i18n="additionalTitle">Trabajos adicionales</h3>
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <h3 class="project-title" data-i18n="ocrTitle">Prototipo de OCR para Android</h3>
+                    <img loading="lazy" src="assets/project-2.png" alt="Prototipo Android de reconocimiento de texto">
+                    <div class="project-content">
+                        <p class="project-type" data-i18n="ocrType">Aplicación móvil</p>
+                        <p data-i18n="ocrText1">Captura imágenes, reconoce texto con ML Kit y permite reutilizar el contenido obtenido.</p>
+                        <div class="project-tags"><span>Android</span><span>Java / Kotlin</span><span>CameraX</span><span>ML Kit</span></div>
                     </div>
                 </article>
             </div>
